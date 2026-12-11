@@ -1,0 +1,53 @@
+{
+  "label_size_inches": {
+    "width": 4.0,
+    "height": 6.0
+  },
+  "resolutions": [
+    {
+      "dpi": 203,
+      "dots_per_mm": 8,
+      "pw_dots": 812,
+      "ll_dots": 1218,
+      "common_printers": [
+        "Zebra ZP450",
+        "Zebra GX420d",
+        "Zebra ZD421 (203 dpi)",
+        "Zebra ZT231 (203 dpi)",
+        "Rollo X1038 / X1040"
+      ],
+      "min_recommended_by_parcel": 2,
+      "min_recommended_by_sscc18": 3,
+      "notes": "Standard direct-thermal shipping label resolution; 10 mil narrow bar ~ 2 dots."
+    },
+    {
+      "dpi": 300,
+      "dots_per_mm": 12,
+      "pw_dots": 1200,
+      "ll_dots": 1800,
+      "common_printers": [
+        "Zebra GX430t",
+        "Zebra ZD421 (300 dpi)",
+        "Zebra ZT411 (300 dpi)",
+        "TSC TE310"
+      ],
+      "min_recommended_by_parcel": 3,
+      "min_recommended_by_sscc18": 4,
+      "notes": "Higher sharpness for small text, multi-up FNSKU labels, and dense GS1-128 barcodes; 10 mil narrow bar = 3 dots."
+    },
+    {
+      "dpi": 600,
+      "dots_per_mm": 24,
+      "pw_dots": 2400,
+      "ll_dots": 3600,
+      "common_printers": [
+        "Zebra ZT411 (600 dpi)",
+        "Zebra ZT610 (600 dpi)"
+      ],
+      "min_recommended_by_parcel": 6,
+      "min_recommended_by_sscc18": 8,
+      "notes": "Micro-label and high-density electronics/compliance thermal transfer printing."
+    }
+  ],
+  "quiet_zone_rule": "Maintain at least 10x narrow-bar module width (^BY) quiet zone to the left and right of every Code-128 and GS1-128 barcode."
+}

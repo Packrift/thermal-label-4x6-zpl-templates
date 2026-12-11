@@ -1,0 +1,13 @@
+template_id,name,dpi,width_in,height_in,print_width_dots,label_length_dots,path,description
+parcel_shipping_203dpi,Parcel Shipping Label,203,4.0,6.0,812,1218,templates/203dpi/parcel_shipping_203dpi.zpl,"Carrier-agnostic 4x6 parcel shipping label with service code, routing barcode, and tracking Code-128"
+parcel_shipping_300dpi,Parcel Shipping Label,300,4.0,6.0,1200,1800,templates/300dpi/parcel_shipping_300dpi.zpl,"Carrier-agnostic 4x6 parcel shipping label with service code, routing barcode, and tracking Code-128"
+warehouse_bin_code128_203dpi,Warehouse Bin Barcode (Code-128),203,4.0,6.0,812,1218,templates/203dpi/warehouse_bin_code128_203dpi.zpl,High-contrast aisle/bay/level/bin location label sized for handheld and forklift scanners
+warehouse_bin_code128_300dpi,Warehouse Bin Barcode (Code-128),300,4.0,6.0,1200,1800,templates/300dpi/warehouse_bin_code128_300dpi.zpl,High-contrast aisle/bay/level/bin location label sized for handheld and forklift scanners
+pallet_sscc18_203dpi,Pallet GS1-128 SSCC-18 Label,203,4.0,6.0,812,1218,templates/203dpi/pallet_sscc18_203dpi.zpl,Standardized pallet/master-carton shipping label with (420) postal and (00) SSCC-18 barcodes
+pallet_sscc18_300dpi,Pallet GS1-128 SSCC-18 Label,300,4.0,6.0,1200,1800,templates/300dpi/pallet_sscc18_300dpi.zpl,Standardized pallet/master-carton shipping label with (420) postal and (00) SSCC-18 barcodes
+fragile_handling_icons_203dpi,Fragile & Handling Warning Icons,203,4.0,6.0,812,1218,templates/203dpi/fragile_handling_icons_203dpi.zpl,Pure ZPL-II vector-drawn fragile wine glass and this-side-up handling arrows with zero external graphics
+fragile_handling_icons_300dpi,Fragile & Handling Warning Icons,300,4.0,6.0,1200,1800,templates/300dpi/fragile_handling_icons_300dpi.zpl,Pure ZPL-II vector-drawn fragile wine glass and this-side-up handling arrows with zero external graphics
+sku_fnsku_multi_up_203dpi,4-Up SKU / FNSKU Unit Labels,203,4.0,6.0,812,1218,templates/203dpi/sku_fnsku_multi_up_203dpi.zpl,Four stacked 4.0 x 1.46 in SKU/FNSKU barcode strips on a single 4x6 thermal sheet with cut guides
+sku_fnsku_multi_up_300dpi,4-Up SKU / FNSKU Unit Labels,300,4.0,6.0,1200,1800,templates/300dpi/sku_fnsku_multi_up_300dpi.zpl,Four stacked 4.0 x 1.46 in SKU/FNSKU barcode strips on a single 4x6 thermal sheet with cut guides
+return_address_203dpi,Return Address & RMA Label,203,4.0,6.0,812,1218,templates/203dpi/return_address_203dpi.zpl,Customer return / warehouse receiving label with return-reason checkboxes and RMA Code-128 barcode
+return_address_300dpi,Return Address & RMA Label,300,4.0,6.0,1200,1800,templates/300dpi/return_address_300dpi.zpl,Customer return / warehouse receiving label with return-reason checkboxes and RMA Code-128 barcode

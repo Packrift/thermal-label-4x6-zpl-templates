@@ -1,0 +1,134 @@
+[
+  {
+    "template_id": "parcel_shipping_203dpi",
+    "name": "Parcel Shipping Label",
+    "dpi": 203,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 812,
+    "label_length_dots": 1218,
+    "path": "templates/203dpi/parcel_shipping_203dpi.zpl",
+    "description": "Carrier-agnostic 4x6 parcel shipping label with service code, routing barcode, and tracking Code-128"
+  },
+  {
+    "template_id": "parcel_shipping_300dpi",
+    "name": "Parcel Shipping Label",
+    "dpi": 300,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 1200,
+    "label_length_dots": 1800,
+    "path": "templates/300dpi/parcel_shipping_300dpi.zpl",
+    "description": "Carrier-agnostic 4x6 parcel shipping label with service code, routing barcode, and tracking Code-128"
+  },
+  {
+    "template_id": "warehouse_bin_code128_203dpi",
+    "name": "Warehouse Bin Barcode (Code-128)",
+    "dpi": 203,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 812,
+    "label_length_dots": 1218,
+    "path": "templates/203dpi/warehouse_bin_code128_203dpi.zpl",
+    "description": "High-contrast aisle/bay/level/bin location label sized for handheld and forklift scanners"
+  },
+  {
+    "template_id": "warehouse_bin_code128_300dpi",
+    "name": "Warehouse Bin Barcode (Code-128)",
+    "dpi": 300,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 1200,
+    "label_length_dots": 1800,
+    "path": "templates/300dpi/warehouse_bin_code128_300dpi.zpl",
+    "description": "High-contrast aisle/bay/level/bin location label sized for handheld and forklift scanners"
+  },
+  {
+    "template_id": "pallet_sscc18_203dpi",
+    "name": "Pallet GS1-128 SSCC-18 Label",
+    "dpi": 203,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 812,
+    "label_length_dots": 1218,
+    "path": "templates/203dpi/pallet_sscc18_203dpi.zpl",
+    "description": "Standardized pallet/master-carton shipping label with (420) postal and (00) SSCC-18 barcodes"
+  },
+  {
+    "template_id": "pallet_sscc18_300dpi",
+    "name": "Pallet GS1-128 SSCC-18 Label",
+    "dpi": 300,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 1200,
+    "label_length_dots": 1800,
+    "path": "templates/300dpi/pallet_sscc18_300dpi.zpl",
+    "description": "Standardized pallet/master-carton shipping label with (420) postal and (00) SSCC-18 barcodes"
+  },
+  {
+    "template_id": "fragile_handling_icons_203dpi",
+    "name": "Fragile & Handling Warning Icons",
+    "dpi": 203,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 812,
+    "label_length_dots": 1218,
+    "path": "templates/203dpi/fragile_handling_icons_203dpi.zpl",
+    "description": "Pure ZPL-II vector-drawn fragile wine glass and this-side-up handling arrows with zero external graphics"
+  },
+  {
+    "template_id": "fragile_handling_icons_300dpi",
+    "name": "Fragile & Handling Warning Icons",
+    "dpi": 300,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 1200,
+    "label_length_dots": 1800,
+    "path": "templates/300dpi/fragile_handling_icons_300dpi.zpl",
+    "description": "Pure ZPL-II vector-drawn fragile wine glass and this-side-up handling arrows with zero external graphics"
+  },
+  {
+    "template_id": "sku_fnsku_multi_up_203dpi",
+    "name": "4-Up SKU / FNSKU Unit Labels",
+    "dpi": 203,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 812,
+    "label_length_dots": 1218,
+    "path": "templates/203dpi/sku_fnsku_multi_up_203dpi.zpl",
+    "description": "Four stacked 4.0 x 1.46 in SKU/FNSKU barcode strips on a single 4x6 thermal sheet with cut guides"
+  },
+  {
+    "template_id": "sku_fnsku_multi_up_300dpi",
+    "name": "4-Up SKU / FNSKU Unit Labels",
+    "dpi": 300,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 1200,
+    "label_length_dots": 1800,
+    "path": "templates/300dpi/sku_fnsku_multi_up_300dpi.zpl",
+    "description": "Four stacked 4.0 x 1.46 in SKU/FNSKU barcode strips on a single 4x6 thermal sheet with cut guides"
+  },
+  {
+    "template_id": "return_address_203dpi",
+    "name": "Return Address & RMA Label",
+    "dpi": 203,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 812,
+    "label_length_dots": 1218,
+    "path": "templates/203dpi/return_address_203dpi.zpl",
+    "description": "Customer return / warehouse receiving label with return-reason checkboxes and RMA Code-128 barcode"
+  },
+  {
+    "template_id": "return_address_300dpi",
+    "name": "Return Address & RMA Label",
+    "dpi": 300,
+    "width_in": 4.0,
+    "height_in": 6.0,
+    "print_width_dots": 1200,
+    "label_length_dots": 1800,
+    "path": "templates/300dpi/return_address_300dpi.zpl",
+    "description": "Customer return / warehouse receiving label with return-reason checkboxes and RMA Code-128 barcode"
+  }
+]
